@@ -1,0 +1,21 @@
+type: edu
+files:
+  - name: src/memorizingtool/BooleanMemorize.java
+    visible: true
+  - name: src/memorizingtool/FileProcessor.java
+    visible: true
+  - name: src/memorizingtool/Memory.java
+    visible: true
+  - name: src/memorizingtool/NumberMemorize.java
+    visible: true
+  - name: src/memorizingtool/WordMemorize.java
+    visible: true
+  - name: test/BehaviourTests.java
+    visible: false
+  - name: test/BugTests.java
+    visible: false
+  - name: test/Consts.java
+    visible: false
+  - name: test/ExceptionsTests.java
+    visible: false
+feedback_link: https://hyperskill.org/projects/369/stages/2186/implement#comment

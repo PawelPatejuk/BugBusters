@@ -1,0 +1,6 @@
+# Project exclude paths
+/.gradle/
+/BugBusters/task/build/
+/BugBusters/task/out/
+/BugBusters/task/out/production/classes/
+/build/
